@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_28dedc2f6a986ceb867b1cac25317b21 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_28dedc2f6a986ceb867b1cac25317b21" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_28dedc2f6a986ceb867b1cac25317b21 = L.map(
+                "map_28dedc2f6a986ceb867b1cac25317b21",
+                {
+                    center: [4.6381, -74.0841],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_28dedc2f6a986ceb867b1cac25317b21);
+
+            
+
+        
+    
+            var tile_layer_204abc5e3d3ac91daa2a534755d9d458 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_204abc5e3d3ac91daa2a534755d9d458.addTo(map_28dedc2f6a986ceb867b1cac25317b21);
+        
+    
+            var marker_d74b456b8140b25f96cd12f73ad54192 = L.marker(
+                [4.6381, -74.0841],
+                {
+}
+            ).addTo(map_28dedc2f6a986ceb867b1cac25317b21);
+        
+    
+        var popup_69022a61fc52a83863335167e1973b8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b352c19c6210f422f36758c827576c51 = $(`<div id="html_b352c19c6210f422f36758c827576c51" style="width: 100.0%; height: 100.0%;">Sede Bogotá - UNAL</div>`)[0];
+                popup_69022a61fc52a83863335167e1973b8d.setContent(html_b352c19c6210f422f36758c827576c51);
+            
+        
+
+        marker_d74b456b8140b25f96cd12f73ad54192.bindPopup(popup_69022a61fc52a83863335167e1973b8d)
+        ;
+
+        
+    
+    
+            marker_d74b456b8140b25f96cd12f73ad54192.bindTooltip(
+                `<div>
+                     Sede Bogotá - UNAL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53f48c3fd189ce79464f77c9297a1801 = L.circleMarker(
+                [4.6381, -74.0841],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_28dedc2f6a986ceb867b1cac25317b21);
+        
+    
+        var popup_d6f80a5cae1ce57512d0d517067177db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fe2ebd2b52269e3ffa05f1fae0b4380 = $(`<div id="html_8fe2ebd2b52269e3ffa05f1fae0b4380" style="width: 100.0%; height: 100.0%;">Plaza Central UNAL</div>`)[0];
+                popup_d6f80a5cae1ce57512d0d517067177db.setContent(html_8fe2ebd2b52269e3ffa05f1fae0b4380);
+            
+        
+
+        circle_marker_53f48c3fd189ce79464f77c9297a1801.bindPopup(popup_d6f80a5cae1ce57512d0d517067177db)
+        ;
+
+        
+    
+</script>
+</html>
